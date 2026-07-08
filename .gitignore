@@ -1,0 +1,7 @@
+node_modules/
+dist/
+packages/server/data/
+packages/server/uploads/
+*.log
+.env
+.claude/settings.local.json
